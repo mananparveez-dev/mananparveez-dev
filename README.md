@@ -66,7 +66,7 @@ Conducting independent practical sessions covering electronics projects, block-b
 
 ## Connect With Me
 
-- LinkedIn: https://www.linkedin.com/
+- LinkedIn: https://www.linkedin.com/in/manan-parveez/
 - GitHub: https://github.com/mananparveez-dev
 
 ---
